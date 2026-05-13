@@ -5,6 +5,8 @@ venv
 
 pip
 - pip install streamlit
+- pip install streamlit pillow requests
+- pip install streamlit pillow
 
 run
 streamlit hello
